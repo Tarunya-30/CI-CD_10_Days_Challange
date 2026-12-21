@@ -20,5 +20,5 @@ def github_webhook():
 def run_my_task():
     print("Running deployment or custom script...")
 
-if __name__ == "__main__":
+if __name__ == "__n__":
     app.run(port=5000)
