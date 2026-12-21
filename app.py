@@ -1,4 +1,4 @@
-from flask import Flask, request
+
 
 app = Flask(__name__)
 
@@ -20,5 +20,5 @@ def github_webhook():
 def run_my_task():
     print("Running deployment or custom script...")
 
-if __name__ == "__n__":
+if __name__ == "__main__":
     app.run(port=5000)
