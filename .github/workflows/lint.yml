@@ -1,0 +1,21 @@
+#workflows
+name: linter
+
+on: 
+  push:
+    paths: "*.py"
+
+
+jobs:
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout the code
+        uses: actions/checkout@v7
+
+      - name: install the linter
+        run: pip install ruff
+    
+      - name: checking the lint
+        run: ruff check .
