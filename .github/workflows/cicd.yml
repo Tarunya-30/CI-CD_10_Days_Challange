@@ -2,7 +2,9 @@
 name: ci/cd
 
 on:
-  push: main 
+  push:
+    branches:
+      - main
 
 #jobs
 jobs:
