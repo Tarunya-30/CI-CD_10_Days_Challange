@@ -30,7 +30,7 @@ jobs:
         run: echo "testing the code"
         
   deploy:
-   # needs: test
+    needs: test
     runs-on: ubuntu-latest
     steps:
       - name: deploy the code
